@@ -1,3 +1,3 @@
 Needs:
-  Prerender.io for Google SEO
-  Compressor.io for image optimization
+  * Prerender.io for Google SEO
+  * Compressor.io for image optimization
